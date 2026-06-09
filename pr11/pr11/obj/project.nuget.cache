@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "I3/cyaKvPr0=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\govno\\Downloads\\Рабочий стол 2\\Лабы и практические\\pr11\\pr11\\pr11.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\govno\\.nuget\\packages\\stub.system.data.sqlite.core.netstandard\\1.0.119\\stub.system.data.sqlite.core.netstandard.1.0.119.nupkg.sha512",
+    "C:\\Users\\govno\\.nuget\\packages\\system.data.sqlite.core\\1.0.119\\system.data.sqlite.core.1.0.119.nupkg.sha512"
+  ],
+  "logs": []
+}
